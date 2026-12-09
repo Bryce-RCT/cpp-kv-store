@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Backend_KeyValue_Store.vcxproj" Id="172a8deb-e11b-4171-af1c-cdce287beb07" />
+</Solution>
